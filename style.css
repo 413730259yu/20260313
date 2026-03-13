@@ -1,0 +1,104 @@
+*{
+    /* border: solid 1px black;  */
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+
+html{
+    /* border: solid 1px red; */
+    height: 100%;
+    width: 100%;
+}
+
+body{
+    /* border: solid 1px blue; */
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    background-color: black;
+}
+
+.card{
+    /*border: solid 1px green; */
+    background-color: pink;
+    /* height: 500px; */
+    width: 70%;
+    display: flex;
+}
+.left{
+    /* border: solid 1px orange; */
+    background-color: lightblue;
+    width: 30%;
+    background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Roasted_coffee_beans.jpg/1280px-Roasted_coffee_beans.jpg');
+    background-size: cover;
+    background-position: center;
+}
+.right{
+    /*border: solid 1px orange; */
+    background-color: white;
+    width: 70%;
+}
+
+h1,h2.h3,li,p{
+    /* margin: 10px 10px; */
+    padding: 10px;
+}
+
+h1{
+    /* border: solid 1px purple; */
+    font-size: 40px;
+    
+}
+.s_text{
+    /* border: solid 1px purple; */
+    font-size: 20px;
+    margin-left: 10px;
+}
+
+ul{
+    display: flex;
+    padding: 0;
+}
+
+ul li{
+    flex: 1;
+    list-style: none;
+    text-align: center;
+}
+
+ul li a {
+    text-decoration: none;
+}
+
+ul li h3 {
+    background-color: #6f4e37; /* 咖啡色 */
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    display: inline-block;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+ul li .message {
+    display: none;
+    font-size: 16px;
+    padding: 0 10px;
+}
+
+ul li a:hover h3 {
+    animation: shake 0.5s;
+}
+
+ul li a:hover + .message {
+    display: block;
+}
+
+@keyframes shake {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    50% { transform: translateX(5px); }
+    75% { transform: translateX(-5px); }
+    100% { transform: translateX(0); }
+}
